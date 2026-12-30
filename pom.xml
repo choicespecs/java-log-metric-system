@@ -32,7 +32,7 @@
         <java.version>17</java.version>
         <flink.version>1.18.1</flink.version>
         <avro.version>1.11.3</avro.version>
-        <parquet.version>1.13.1</parquet.version>
+        <parquet.version>1.15.2</parquet.version>
         <hadoop.version>3.3.6</hadoop.version>
         <spark.version>3.5.1</spark.version>
         <protobuf.version>3.25.1</protobuf.version>
